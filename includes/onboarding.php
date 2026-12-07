@@ -1,25 +1,15 @@
 <?php
 /**
- * The one thing this plugin asks of you, asked on its own screen.
+ * Install time and the review-answer migration.
  *
- * Guideline 11 says a plugin must not hijack the dashboard. The cheapest way to
- * comply is to own no global hook at all: there is no `admin_notices` here, no
- * redirect after activation, nothing that appears on a screen belonging to
- * WordPress or to somebody else's plugin. The review request is rendered by our
- * own settings page, once, after a week of actual use, and can be turned off for
- * good.
+ * Guideline 11 says a plugin must not hijack the dashboard: there is no
+ * `admin_notices` here and no redirect after activation. The one review
+ * request comes from the shared Lynbro core, on this plugin's own screen.
  *
  * @package LynbroDanadresse
  */
 
 defined( 'ABSPATH' ) || exit;
-
-/**
- * How long the plugin must have been installed before the request may appear.
- */
-if ( ! defined( 'LYNBRO_DANADRESSE_REVIEW_DELAY' ) ) {
-	define( 'LYNBRO_DANADRESSE_REVIEW_DELAY', 7 * DAY_IN_SECONDS );
-}
 
 /**
  * Remember when the plugin was first activated. Called from activation.
@@ -33,80 +23,26 @@ function lynbro_danadresse_record_install_time() {
 }
 
 /**
- * Whether the review request has earned the right to be shown.
+ * Carry an old "don't ask again" answer over to the shared review prompt.
  *
- * @return bool
- */
-function lynbro_danadresse_should_ask_for_review() {
-	if ( ! current_user_can( 'manage_options' ) ) {
-		return false;
-	}
-
-	if ( get_user_meta( get_current_user_id(), 'lynbro_danadresse_review_dismissed', true ) ) {
-		return false;
-	}
-
-	$installed = (int) get_option( 'lynbro_danadresse_installed_at', 0 );
-	if ( ! $installed ) {
-		// Upgraded from a version that did not record this — start the clock now.
-		lynbro_danadresse_record_install_time();
-		return false;
-	}
-	if ( ( time() - $installed ) < LYNBRO_DANADRESSE_REVIEW_DELAY ) {
-		return false;
-	}
-
-	// Only ask people for whom the plugin has actually done something.
-	$stats = get_option( LYNBRO_DANADRESSE_STATS_OPTION, array() );
-	return is_array( $stats ) && ! empty( $stats );
-}
-
-/**
- * Render the review request. Called from our settings page, nowhere else.
+ * Earlier versions drew their own review request and stored the answer in
+ * lynbro_danadresse_review_dismissed. The one review request now comes from the shared Lynbro
+ * core, so a user who said "no" before is recorded as "never" in the core's
+ * per-user state and is not asked again.
  *
  * @return void
  */
-function lynbro_danadresse_render_review_prompt() {
-	if ( ! lynbro_danadresse_should_ask_for_review() ) {
+function lynbro_danadresse_migrate_review_dismissal() {
+	$user_id = get_current_user_id();
+	if ( ! $user_id || ! class_exists( 'Lynbro_Core_Feedback' ) ) {
 		return;
 	}
-
-	$dismiss = wp_nonce_url(
-		add_query_arg( 'lynbro_danadresse_dismiss_review', '1' ),
-		'lynbro_danadresse_dismiss_review'
-	);
-	?>
-	<div class="lynbro-section lynbro-danadresse-review">
-		<p>
-			<?php esc_html_e( 'Has Lynbro Danadresse been useful on your site? A few words on WordPress.org help other Danish shops find it.', 'lynbro-danadresse' ); ?>
-		</p>
-		<p class="lynbro-tools-row">
-			<a class="button button-primary" href="https://wordpress.org/support/plugin/lynbro-danadresse/reviews/#new-post" target="_blank" rel="noopener noreferrer">
-				<?php esc_html_e( 'Write a review', 'lynbro-danadresse' ); ?>
-			</a>
-			<a class="button" href="<?php echo esc_url( $dismiss ); ?>"><?php esc_html_e( 'No thanks', 'lynbro-danadresse' ); ?></a>
-		</p>
-	</div>
-	<?php
+	if ( ! get_user_meta( $user_id, 'lynbro_danadresse_review_dismissed', true ) ) {
+		return;
+	}
+	$state = get_user_meta( $user_id, Lynbro_Core_Feedback::USER_META, true );
+	$state = Lynbro_Core_Feedback::apply_answer( $state, 'lynbro-danadresse', 'never', time() );
+	update_user_meta( $user_id, Lynbro_Core_Feedback::USER_META, $state );
+	delete_user_meta( $user_id, 'lynbro_danadresse_review_dismissed' );
 }
-
-/**
- * Handle "No thanks" — hide the request for this user, permanently.
- *
- * @return void
- */
-function lynbro_danadresse_dismiss_review() {
-	if ( ! isset( $_GET['lynbro_danadresse_dismiss_review'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- nonce checked immediately below.
-		return;
-	}
-	if ( ! current_user_can( 'manage_options' ) ) {
-		return;
-	}
-	check_admin_referer( 'lynbro_danadresse_dismiss_review' );
-
-	update_user_meta( get_current_user_id(), 'lynbro_danadresse_review_dismissed', 1 );
-
-	wp_safe_redirect( remove_query_arg( array( 'lynbro_danadresse_dismiss_review', '_wpnonce' ) ) );
-	exit;
-}
-add_action( 'admin_init', 'lynbro_danadresse_dismiss_review' );
+add_action( 'admin_init', 'lynbro_danadresse_migrate_review_dismissal' );

@@ -1,14 +1,14 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the lynbro-danadresse 0.4.5 package.
+# This file is distributed under the same license as the lynbro-danadresse 0.4.6 package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: lynbro-danadresse 0.4.5\n"
+"Project-Id-Version: lynbro-danadresse 0.4.6\n"
 "Report-Msgid-Bugs-To: https://soge.dk\n"
-"POT-Creation-Date: 2026-11-11 15:34+0100\n"
+"POT-Creation-Date: 2026-12-07 04:32+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -225,15 +225,15 @@ msgstr ""
 msgid "Open the translation project"
 msgstr ""
 
-#: admin/log-tab.php:22 admin/settings.php:425
+#: admin/log-tab.php:22 admin/settings.php:420
 msgid "Autocomplete"
 msgstr ""
 
-#: admin/log-tab.php:23 admin/settings.php:345
+#: admin/log-tab.php:23 admin/settings.php:340
 msgid "Address validation"
 msgstr ""
 
-#: admin/log-tab.php:24 admin/settings.php:421
+#: admin/log-tab.php:24 admin/settings.php:416
 msgid "Test lookup"
 msgstr ""
 
@@ -314,15 +314,15 @@ msgstr ""
 msgid "Status"
 msgstr ""
 
-#: admin/settings.php:121 admin/settings.php:435
+#: admin/settings.php:121 admin/settings.php:430
 msgid "Statistics"
 msgstr ""
 
-#: admin/settings.php:122 admin/settings.php:436
+#: admin/settings.php:122 admin/settings.php:431
 msgid "Log"
 msgstr ""
 
-#: admin/settings.php:124 includes/lynbro-core/lynbro-core.php:1626
+#: admin/settings.php:124 includes/lynbro-core/lynbro-core.php:1642
 msgid "Tools"
 msgstr ""
 
@@ -344,82 +344,82 @@ msgid ""
 "WooCommerce and every major form builder — powered by danadresse.dk."
 msgstr ""
 
-#: admin/settings.php:202
+#: admin/settings.php:197
 msgid "Get started in 30 seconds"
 msgstr ""
 
-#: admin/settings.php:204
+#: admin/settings.php:199
 msgid ""
 "Address autofill needs a free danadresse.dk API key — 2,000 lookups every "
 "month, no card required. Create your key, then paste it in the field below "
 "and save."
 msgstr ""
 
-#: admin/settings.php:207
+#: admin/settings.php:202
 msgid "Get a free API key →"
 msgstr ""
 
-#: admin/settings.php:208
+#: admin/settings.php:203
 msgid "I already have an account"
 msgstr ""
 
-#: admin/settings.php:210
+#: admin/settings.php:205
 msgid ""
 "Need more than 2,000 lookups a month? Larger plans are available on "
 "danadresse.dk — the plugin itself is always free."
 msgstr ""
 
-#: admin/settings.php:219
+#: admin/settings.php:214
 msgid "API key"
 msgstr ""
 
-#: admin/settings.php:226
+#: admin/settings.php:221
 msgid ""
 "Get a free API key (2,000 lookups/month) from your danadresse.dk dashboard. "
 "The key is stored on your server and never sent to visitors’ browsers."
 msgstr ""
 
-#: admin/settings.php:227
+#: admin/settings.php:222
 msgid "Open danadresse.dk dashboard"
 msgstr ""
 
-#: admin/settings.php:233
+#: admin/settings.php:228
 msgid "Suggestion detail"
 msgstr ""
 
-#: admin/settings.php:236
+#: admin/settings.php:231
 msgid "Full address incl. floor/door (recommended for delivery)"
 msgstr ""
 
-#: admin/settings.php:237
+#: admin/settings.php:232
 msgid "Street entrance only (no floor/door)"
 msgstr ""
 
-#: admin/settings.php:243
+#: admin/settings.php:238
 msgid "Typo tolerance"
 msgstr ""
 
-#: admin/settings.php:247
+#: admin/settings.php:242
 msgid "Fuzzy matching (also folds oe↔ø, aa↔å, ae↔æ)"
 msgstr ""
 
-#: admin/settings.php:253
+#: admin/settings.php:248
 msgid "Max suggestions"
 msgstr ""
 
-#: admin/settings.php:262
+#: admin/settings.php:257
 msgid "Minimum characters"
 msgstr ""
 
-#: admin/settings.php:267
+#: admin/settings.php:262
 msgid "Lookups start after this many typed characters."
 msgstr ""
 
-#: admin/settings.php:292
+#: admin/settings.php:287
 msgid "Where autofill runs"
 msgstr ""
 
-#: admin/settings.php:293
+#: admin/settings.php:288
 msgid ""
 "Turn address autofill on for the plugins you use. Plugins detected as active "
 "on this site are marked. Composite address fields (WooCommerce, WPForms, "
@@ -427,64 +427,64 @@ msgid ""
 "Memberships Pro) also fill postcode and city automatically."
 msgstr ""
 
-#: admin/settings.php:306
+#: admin/settings.php:301
 msgid "Active on this site"
 msgstr ""
 
-#: admin/settings.php:308
+#: admin/settings.php:303
 msgid "Not detected"
 msgstr ""
 
-#: admin/settings.php:315
+#: admin/settings.php:310
 msgid "Enabled"
 msgstr ""
 
-#: admin/settings.php:324
+#: admin/settings.php:319
 msgid "Auto-detect"
 msgstr ""
 
-#: admin/settings.php:328
+#: admin/settings.php:323
 msgid ""
 "Also attach to any text field that looks like an address (by label, name or "
 "placeholder)"
 msgstr ""
 
-#: admin/settings.php:330
+#: admin/settings.php:325
 msgid ""
 "Catches address fields in themes and form plugins without a dedicated "
 "adapter. Turn off if it attaches to a field it should not."
 msgstr ""
 
-#: admin/settings.php:335
+#: admin/settings.php:330
 msgid "Denmark only"
 msgstr ""
 
-#: admin/settings.php:339
+#: admin/settings.php:334
 msgid ""
 "Only suggest when the selected country is Denmark (or the form has no "
 "country field)"
 msgstr ""
 
-#: admin/settings.php:349
+#: admin/settings.php:344
 msgid ""
 "Validate Danish delivery addresses at WooCommerce checkout (result saved on "
 "the order)"
 msgstr ""
 
-#: admin/settings.php:353
+#: admin/settings.php:348
 msgid "Block checkout when the address is not recognised at all"
 msgstr ""
 
-#: admin/settings.php:355
+#: admin/settings.php:350
 msgid ""
 "Validation never blocks checkout when the address service is unreachable."
 msgstr ""
 
-#: admin/settings.php:360
+#: admin/settings.php:355
 msgid "Custom CSS selectors"
 msgstr ""
 
-#: admin/settings.php:366
+#: admin/settings.php:361
 msgid ""
 "One CSS selector per line for any address field not covered above (e.g. a "
 "single Contact Form 7 or Elementor field). Inputs with a data-lynbro-"
@@ -492,78 +492,78 @@ msgid ""
 "automatically."
 msgstr ""
 
-#: admin/settings.php:372
+#: admin/settings.php:367
 msgid "Shortcode & block"
 msgstr ""
 
-#: admin/settings.php:375
+#: admin/settings.php:370
 msgid "Or add the “Danish address field” block in the editor."
 msgstr ""
 
-#: admin/settings.php:395
+#: admin/settings.php:390
 msgid "Service status"
 msgstr ""
 
-#: admin/settings.php:398
+#: admin/settings.php:393
 msgid "API key configured"
 msgstr ""
 
-#: admin/settings.php:400
+#: admin/settings.php:395
 msgid "No API key"
 msgstr ""
 
-#: admin/settings.php:401
+#: admin/settings.php:396
 msgid "Create a free key at danadresse.dk"
 msgstr ""
 
-#: admin/settings.php:404
+#: admin/settings.php:399
 msgid "Quota and plan details live in your danadresse.dk dashboard."
 msgstr ""
 
-#: admin/settings.php:405
+#: admin/settings.php:400
 msgid "Open usage"
 msgstr ""
 
-#: admin/settings.php:410
+#: admin/settings.php:405
 msgid "This API key is blocked"
 msgstr ""
 
-#: admin/settings.php:411
+#: admin/settings.php:406
 msgid ""
 "The key was used from more devices than your plan allows. Only the account "
 "owner can unlock it, from the danadresse.dk dashboard — for security it "
 "cannot be done from here."
 msgstr ""
 
-#: admin/settings.php:413
+#: admin/settings.php:408
 msgid "Unlock in danadresse.dk dashboard"
 msgstr ""
 
-#: admin/settings.php:415
+#: admin/settings.php:410
 msgid ""
 "In the dashboard: Indstillinger → nøgler → “Skift enhed / Lås op”. Lookups "
 "resume on the next request."
 msgstr ""
 
-#: admin/settings.php:422
+#: admin/settings.php:417
 msgid ""
 "Runs a live request through your API key — a quick way to confirm everything "
 "works."
 msgstr ""
 
-#: admin/settings.php:424
+#: admin/settings.php:419
 msgid "e.g. Rådhuspladsen 1"
 msgstr ""
 
-#: admin/settings.php:426
+#: admin/settings.php:421
 msgid "Validate (datavask)"
 msgstr ""
 
-#: admin/settings.php:432
+#: admin/settings.php:427
 msgid "Usage"
 msgstr ""
 
-#: admin/settings.php:433
+#: admin/settings.php:428
 msgid ""
 "Day-by-day lookup counts recorded on this site are on the Statistics screen; "
 "anything that failed is on the Log screen."
@@ -635,10 +635,10 @@ msgstr ""
 msgid "Too many lookups. Please wait a moment."
 msgstr ""
 
-#: includes/ajax.php:105 includes/lynbro-core/lynbro-core.php:764
-#: includes/lynbro-core/lynbro-core.php:1534
-#: includes/lynbro-core/lynbro-core.php:1739
-#: includes/lynbro-core/lynbro-core.php:1765
+#: includes/ajax.php:105 includes/lynbro-core/lynbro-core.php:780
+#: includes/lynbro-core/lynbro-core.php:1550
+#: includes/lynbro-core/lynbro-core.php:1755
+#: includes/lynbro-core/lynbro-core.php:1781
 msgid "Insufficient permissions."
 msgstr ""
 
@@ -961,395 +961,425 @@ msgid ""
 msgstr ""
 
 #: includes/lynbro-core/lynbro-core.php:495
-msgid "Translate"
+msgid "Booking"
 msgstr ""
 
 #: includes/lynbro-core/lynbro-core.php:496
+msgid ""
+"Appointment booking for one business on your own server: services, staff, "
+"schedules, reminders and a one-click move from Amelia."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:499
+msgid "Translate"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:500
 msgid ""
 "Run your site in several languages, with machine translation on your own "
 "OpenAI key — nothing metered, nothing sold by the word."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:499
+#: includes/lynbro-core/lynbro-core.php:503
+msgid "Contact Buttons"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:504
+msgid ""
+"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
+"load only when a visitor asks."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:507
 msgid "Shield"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:500
+#: includes/lynbro-core/lynbro-core.php:508
 msgid ""
 "Security headers, HTTPS with HSTS, a small firewall against injection probes "
 "and the hardening switches every site needs."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:503
+#: includes/lynbro-core/lynbro-core.php:511
 msgid "Anti-Spam"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:504
+#: includes/lynbro-core/lynbro-core.php:512
 msgid ""
 "Spam checks that run on your own server. No account, no subscription, every "
 "block says why — and a held message is never lost."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:507
+#: includes/lynbro-core/lynbro-core.php:515
 msgid "Login Guard"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:508
+#: includes/lynbro-core/lynbro-core.php:516
 msgid ""
 "Move wp-login.php, limit failed sign-ins and add app-based two-factor — with "
 "three ways back in."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:511
+#: includes/lynbro-core/lynbro-core.php:519
 msgid "Cookie Consent"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:512
+#: includes/lynbro-core/lynbro-core.php:520
 msgid ""
 "A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject "
 "button and 35 languages."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:515
+#: includes/lynbro-core/lynbro-core.php:523
 msgid "Activity Log"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:516
+#: includes/lynbro-core/lynbro-core.php:524
 msgid ""
 "Who did what, when and from where — written down on your own server, "
 "searchable, exportable, and deleted on your schedule."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:519
+#: includes/lynbro-core/lynbro-core.php:527
 msgid "Data Retention"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:520
+#: includes/lynbro-core/lynbro-core.php:528
 msgid ""
 "Find where personal data actually sits in your database, then delete it on a "
 "schedule — with a dry run before every deletion."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:523
+#: includes/lynbro-core/lynbro-core.php:531
 msgid "Accessibility"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:524
+#: includes/lynbro-core/lynbro-core.php:532
 msgid ""
 "Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
 "overlay, no page limit."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:527
+#: includes/lynbro-core/lynbro-core.php:535
+msgid "Site Check"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:536
+msgid ""
+"A free website check for your visitors: HTTPS, headers, cookies before "
+"consent, accessibility, SPF/DKIM/DMARC — report on screen."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:539
 msgid "SEO"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:528
+#: includes/lynbro-core/lynbro-core.php:540
 msgid ""
 "Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
 "phones home."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:531
+#: includes/lynbro-core/lynbro-core.php:543
 msgid "SMTP Mailer"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:532
+#: includes/lynbro-core/lynbro-core.php:544
 msgid ""
 "WordPress email through your own SMTP server — with an email log, resend, a "
 "backup connection and failure alerts."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:535
+#: includes/lynbro-core/lynbro-core.php:547
+msgid "Newsletter"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:548
+msgid ""
+"Self-hosted newsletters with safe sending: consent records, a test after the "
+"last edit and approval by typing the exact recipient count."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:551
 msgid "Social Feed"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:536
+#: includes/lynbro-core/lynbro-core.php:552
 msgid ""
 "An Instagram feed on your site without a Meta token stored in WordPress."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:539
+#: includes/lynbro-core/lynbro-core.php:555
 msgid "Reviews Cache"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:540
+#: includes/lynbro-core/lynbro-core.php:556
 msgid "Show your Google reviews without putting an API key in WordPress."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:543
+#: includes/lynbro-core/lynbro-core.php:559
 msgid "Links"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:544
+#: includes/lynbro-core/lynbro-core.php:560
 msgid ""
 "Find broken links and manage redirects on your own server, with the reason "
 "for every verdict."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:547
+#: includes/lynbro-core/lynbro-core.php:563
 msgid "Danadresse Autofill"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:548
+#: includes/lynbro-core/lynbro-core.php:564
 msgid ""
 "Danish address autocomplete and validation for WooCommerce, WPForms, "
 "Gravity, Fluent, Formidable and EDD."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:551
+#: includes/lynbro-core/lynbro-core.php:567
 msgid "Soge Lookup"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:552
+#: includes/lynbro-core/lynbro-core.php:568
 msgid ""
 "Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
 "number."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:555
+#: includes/lynbro-core/lynbro-core.php:571
 msgid "CVR Checkout"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:556
+#: includes/lynbro-core/lynbro-core.php:572
 msgid ""
 "Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES) "
 "validation and an EAN/GLN field."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:559
+#: includes/lynbro-core/lynbro-core.php:575
 msgid "Danish Shipping"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:560
+#: includes/lynbro-core/lynbro-core.php:576
 msgid ""
 "Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
 "checkout, plus clean shipping methods."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:563
+#: includes/lynbro-core/lynbro-core.php:579
 msgid "API Auth"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:564
+#: includes/lynbro-core/lynbro-core.php:580
 msgid ""
 "JSON Web Tokens for the REST API that you can actually revoke, with scopes "
 "and a journal of refusals."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:775
+#: includes/lynbro-core/lynbro-core.php:791
 msgid "Lynbro plugins"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:776
+#: includes/lynbro-core/lynbro-core.php:792
 msgid ""
 "Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no "
 "credits, your data stays on your site."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:783
+#: includes/lynbro-core/lynbro-core.php:799
 msgid "More from Lynbro"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:784
+#: includes/lynbro-core/lynbro-core.php:800
 msgid ""
 "The rest of the suite. What is already on this site is marked; nothing "
 "installs without you asking for it."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:808
+#: includes/lynbro-core/lynbro-core.php:824
 msgid "Active"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:810
+#: includes/lynbro-core/lynbro-core.php:826
 msgid "Installed"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:812
+#: includes/lynbro-core/lynbro-core.php:828
 msgid "On WordPress.org"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:814
+#: includes/lynbro-core/lynbro-core.php:830
 msgid "Coming soon"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:821
+#: includes/lynbro-core/lynbro-core.php:837
 msgid "Activate"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:823
-#: includes/lynbro-core/lynbro-core.php:1447
+#: includes/lynbro-core/lynbro-core.php:839
+#: includes/lynbro-core/lynbro-core.php:1463
 msgid "Install now"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:826
-#: includes/lynbro-core/lynbro-core.php:1451
+#: includes/lynbro-core/lynbro-core.php:842
+#: includes/lynbro-core/lynbro-core.php:1467
 msgid "View on WordPress.org"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:828
-#: includes/lynbro-core/lynbro-core.php:1453
+#: includes/lynbro-core/lynbro-core.php:844
+#: includes/lynbro-core/lynbro-core.php:1469
 msgid "Learn more"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:837
+#: includes/lynbro-core/lynbro-core.php:853
 msgid "About Lynbro"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:838
+#: includes/lynbro-core/lynbro-core.php:854
 msgid ""
 "Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
 "free cores — no credits, no paywalls on the essentials, your data on your "
 "own site. Made in Denmark."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:840
+#: includes/lynbro-core/lynbro-core.php:856
 msgid "Visit Lynbro"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:841
+#: includes/lynbro-core/lynbro-core.php:857
 msgid "Suggest a feature or report a bug"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:843
+#: includes/lynbro-core/lynbro-core.php:859
 msgid ""
 "Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
 "nothing is sent from your site."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:869
+#: includes/lynbro-core/lynbro-core.php:885
 #, php-format
 msgid ""
 "Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on "
 "this site)."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1334
+#: includes/lynbro-core/lynbro-core.php:1350
 #, php-format
 msgid "Is %s doing its job?"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1338
+#: includes/lynbro-core/lynbro-core.php:1354
 msgid ""
 "You have used it for a couple of weeks now. If it works for you, a short "
 "review on WordPress.org helps other site owners find it — honest ones, "
 "critical ones included."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1340
+#: includes/lynbro-core/lynbro-core.php:1356
 msgid ""
 "You have used it for a couple of weeks now. If it works for you — or if "
 "something is missing — tell us on our public roadmap. That is how we decide "
 "what to build next."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1345 includes/onboarding.php:85
+#: includes/lynbro-core/lynbro-core.php:1361
 msgid "Write a review"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1345
-#: includes/lynbro-core/lynbro-core.php:1347
-#: includes/lynbro-core/lynbro-core.php:1353
-#: includes/lynbro-core/lynbro-core.php:1451
-#: includes/lynbro-core/lynbro-core.php:1453
+#: includes/lynbro-core/lynbro-core.php:1361
+#: includes/lynbro-core/lynbro-core.php:1363
+#: includes/lynbro-core/lynbro-core.php:1369
+#: includes/lynbro-core/lynbro-core.php:1467
+#: includes/lynbro-core/lynbro-core.php:1469
 msgid "(opens in a new tab)"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1347
+#: includes/lynbro-core/lynbro-core.php:1363
 msgid "Share feedback"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1349
+#: includes/lynbro-core/lynbro-core.php:1365
 msgid "Maybe later"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1350
+#: includes/lynbro-core/lynbro-core.php:1366
 msgid "Don't ask again"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1353
+#: includes/lynbro-core/lynbro-core.php:1369
 msgid "Something not working? Ask for help"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1407
+#: includes/lynbro-core/lynbro-core.php:1423
 msgid "WooCommerce is active"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1408
+#: includes/lynbro-core/lynbro-core.php:1424
 msgid "a form plugin is active"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1409
+#: includes/lynbro-core/lynbro-core.php:1425
 msgid "the site is set up for Denmark"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1410
+#: includes/lynbro-core/lynbro-core.php:1426
 msgid "comments are open"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1411
+#: includes/lynbro-core/lynbro-core.php:1427
 msgid "tracking tags are active"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1412
+#: includes/lynbro-core/lynbro-core.php:1428
 msgid "visitors can create accounts"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1421
+#: includes/lynbro-core/lynbro-core.php:1437
 msgid "Suggested because %l."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1475
-#: includes/lynbro-core/lynbro-core.php:1506
+#: includes/lynbro-core/lynbro-core.php:1491
+#: includes/lynbro-core/lynbro-core.php:1522
 msgid "Suggested for this site"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1476
+#: includes/lynbro-core/lynbro-core.php:1492
 msgid "Hide suggestions"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1478
+#: includes/lynbro-core/lynbro-core.php:1494
 msgid ""
 "Other Lynbro plugins that fit what this site uses. Nothing is installed "
 "unless you click."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1479
+#: includes/lynbro-core/lynbro-core.php:1495
 msgid "All Lynbro plugins"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1507
+#: includes/lynbro-core/lynbro-core.php:1523
 msgid ""
 "Picked from what this site already uses — read on this site, nothing is sent "
 "anywhere."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1627
+#: includes/lynbro-core/lynbro-core.php:1643
 msgid ""
 "Export this plugin&#8217;s settings as a JSON backup, or reset them to "
 "defaults. 100% local — nothing leaves your site."
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1633
+#: includes/lynbro-core/lynbro-core.php:1649
 msgid "Export settings (JSON)"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1635
+#: includes/lynbro-core/lynbro-core.php:1651
 msgid "Reset all settings to defaults?"
 msgstr ""
 
-#: includes/lynbro-core/lynbro-core.php:1639
+#: includes/lynbro-core/lynbro-core.php:1655
 msgid "Reset to defaults"
-msgstr ""
-
-#: includes/onboarding.php:81
-msgid ""
-"Has Lynbro Danadresse been useful on your site? A few words on WordPress.org "
-"help other Danish shops find it."
-msgstr ""
-
-#: includes/onboarding.php:87
-msgid "No thanks"
 msgstr ""
 
 #: includes/woocommerce.php:99

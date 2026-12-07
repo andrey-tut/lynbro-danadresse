@@ -3,7 +3,7 @@
  * Plugin Name:       Lynbro Danadresse
  * Plugin URI:        https://plugins.lynbro.dk/lynbro-danadresse
  * Description:       Typo-tolerant Danish address autocomplete and validation (DAWA-compatible) that autofills WooCommerce and every major form builder — powered by danadresse.dk.
- * Version:           0.4.5
+ * Version:           0.4.6
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            Lynbro
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'LYNBRO_DANADRESSE_VERSION', '0.4.5' );
+define( 'LYNBRO_DANADRESSE_VERSION', '0.4.6' );
 define( 'LYNBRO_DANADRESSE_FILE', __FILE__ );
 define( 'LYNBRO_DANADRESSE_DIR', plugin_dir_path( __FILE__ ) );
 define( 'LYNBRO_DANADRESSE_URL', plugin_dir_url( __FILE__ ) );

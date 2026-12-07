@@ -176,11 +176,6 @@ function lynbro_danadresse_render_settings_page() {
 				lynbro_danadresse_render_tab_settings();
 		}
 
-		// Rendered here, on our own screen, rather than through admin_notices —
-		// see includes/onboarding.php.
-		if ( function_exists( 'lynbro_danadresse_render_review_prompt' ) ) {
-			lynbro_danadresse_render_review_prompt();
-		}
 		?>
 	</div>
 	<?php
