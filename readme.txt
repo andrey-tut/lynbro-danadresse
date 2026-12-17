@@ -4,7 +4,7 @@ Tags: address autocomplete, denmark, dawa, woocommerce, address validation
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.4.6
+Stable tag: 0.4.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -148,6 +148,10 @@ Yes. Translations are served by translate.wordpress.org and installed by WordPre
 9. How it works — one address, typed once, autofilled into checkout, form and membership fields.
 
 == Changelog ==
+
+= 0.4.7 =
+* Better Ukrainian and Russian translation: every string was checked a second time by a native-language review against the WordPress.org glossary for the language — Russian loan-words and literal phrasing replaced, plural forms checked, the same terms used throughout.
+* On a phone, wide lists in the plugin screens show each row as a card with labels, so nothing hides past the edge of the screen.
 
 = 0.4.6 =
 * One review request only: the plugin's own review notice is gone, so only the shared Lynbro prompt can ask, and a "don't show again" given to the old notice is kept.
